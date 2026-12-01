@@ -1,0 +1,13 @@
+﻿# File khóa tạm thời khi đang mở KiCad
+*.lck
+~*
+
+# Thư mục backup tự động của KiCad
+*-backups/
+*.bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+
+# Cấu hình hiển thị cá nhân
+*.kicad_prl
+fp-info-cache
