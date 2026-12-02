@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "NE555_PWM_DRIVER") (type "KiCad") (uri "${KIPRJMOD}/NE555_PWM_DRIVER.pretty") (options "") (descr ""))
+)
