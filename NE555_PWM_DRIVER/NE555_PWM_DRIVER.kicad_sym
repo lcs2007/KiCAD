@@ -721,7 +721,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "NE555_PWM_DRIVER:TO-220-3_Horizontal_TabDown"
+		(property "Footprint" "NE555_PWM_DRIVER:TO-220-3_Vertical"
 			(at 5.08 -1.905 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1621,7 +1621,7 @@
 				)
 			)
 		)
-		(property "Footprint" "NE555_PWM_DRIVER:Potentiometer_Vishay_148-149_Single_Vertical"
+		(property "Footprint" "NE555_PWM_DRIVER:Potentiometer_Bourns_3296W_Vertical"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1883,7 +1883,7 @@
 				)
 			)
 		)
-		(property "Footprint" "NE555_PWM_DRIVER:TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm"
+		(property "Footprint" "NE555_PWM_DRIVER:TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
